@@ -4,7 +4,7 @@
   "description" : "Secure Trading's Loader package.",
   "license" : "MIT",
   "require" : {
-    "php" : "^8.2"
+    "php" : "^8.1"
   },
   "require-dev" : {
     "securetrading/unittest" : "^4.0"
